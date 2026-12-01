@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets & caches
+data/
+MELD.Raw/
+*.tar.gz
+*.zip
+.cache/
+huggingface/
+
+# Logs & runtime telemetry
+logs/
+*.log
+*.csv
+
+# OS & Editor junk
+.DS_Store
+.vscode/
+.idea/
+*.swp
