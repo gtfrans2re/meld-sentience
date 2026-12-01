@@ -66,7 +66,7 @@ def main() -> None:
     optimizer = torch.optim.Adam(policy.parameters(), lr=3e-3)
 
     batch_size = 64
-    steps = 400
+    steps = 1500
     running_baseline = 0.0
 
     for step in range(1, steps + 1):
